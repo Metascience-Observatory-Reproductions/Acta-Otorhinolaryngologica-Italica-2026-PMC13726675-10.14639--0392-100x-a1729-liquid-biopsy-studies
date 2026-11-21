@@ -1,0 +1,25 @@
+Study,Country,N,Stage (I-II) (n),Stage (III-IV) (n),Diagnostic method,Positive,Negative,Quality assessment score
+"Xu, 2019",China,382,188,194,LB,24.2,76.5,5
+"Yang, 2024",China,20,10,10,LB,7.3,92,1
+"Wu, 2021",China,78,40,38,LB,14.2,86.1,2
+"Poel, 2020",Netherlands,83,58,25,LB,12.8,82.6,2
+"Zhang, 2024",China,17,10,7,LB,26.9,70.7,6
+"Wang, 2020",China,50,25,25,LB,25.3,76.5,2
+"Liu, 2023",China,40,NS,NS,LB,31.2,69,2
+"Wang, 2018",China,54,12,42,LB,9,89.8,1
+"Zhang, 2016",Australia,43,36,17,LB,18.3,82.6,0
+"Gao, 2022",China,60,30,30,LB,7.5,85.5,3
+"Xu, 2019",China,30,NS,NS,LB,12.7,67,6
+"Tian, 2015",China,76,40,36,LB,20.6,92.5,13
+"Kikkawa, 2014",Japan,46,23,23,LB,7.4,88.8,4
+"Hu, 2024",China,22,11,11,LB,12.1,72.2,7
+"Kikkawa, 2010",Japan,20,10,10,LB,24.5,71.3,6
+"Meng, 2022",China,10,5,5,LB,21.6,69.7,7
+"Wu, 2023",China,117,80,37,LB,12.7,74.6,3
+"Feng, 2011",China,100,NS,NS,LB,22.9,80.6,9
+"Liu, 2020",China,91,53,38,LB,28.9,78.1,6
+"Fukumoto, 2014",Japan,44,22,22,LB,6.8,74.3,1
+"Lin, 2021",China,19,NS,NS,LB,28.8,82.9,14
+"Li, 2022",China,113,51,62,LB,25.9,74.2,4
+"Wei, 2023",China,56,NS,NS,LB,16,74.3,10
+"Kinoshita, 2013",Japan,46,20,26,LB,10.9,76.5,7
